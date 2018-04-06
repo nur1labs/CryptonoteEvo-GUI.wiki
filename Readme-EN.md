@@ -19,7 +19,7 @@ None
 
 Linux
 
-`$ git clone https://github.com/FndNur1Labs/CryptonoteEvo.git
+$ git clone https://github.com/FndNur1Labs/CryptonoteEvo.git
 
 $ cd CryptonoteEvo
 
@@ -43,4 +43,4 @@ $ cd build
 
 $ cmake ..
 
-$ make -j4`
+$ make -j4
